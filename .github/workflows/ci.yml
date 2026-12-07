@@ -13,7 +13,7 @@ jobs:
       matrix:
         sdk: ['3.5.0', stable]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dart-lang/setup-dart@v1
         with:
           sdk: ${{ matrix.sdk }}
@@ -40,7 +40,7 @@ jobs:
   pana:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dart-lang/setup-dart@v1
       - run: dart pub global activate pana
       - run: dart pub global run pana --no-warning --exit-code-threshold 0 .

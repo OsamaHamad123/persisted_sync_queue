@@ -1,8 +1,7 @@
 name: persisted_sync_queue
 description: >-
-  A backend-agnostic, persisted operation queue for offline-first Dart and
-  Flutter apps: ordered replay, retry with backoff, idempotency keys,
-  coalescing and dead letters, stored in Hive CE.
+  Persisted, backend-agnostic operation queue for offline-first apps: ordered
+  replay, retry with backoff, idempotency keys and coalescing, on Hive CE.
 version: 0.1.0
 repository: https://github.com/OsamaHamad123/persisted_sync_queue
 issue_tracker: https://github.com/OsamaHamad123/persisted_sync_queue/issues
@@ -17,7 +16,7 @@ environment:
   sdk: ^3.5.0
 
 dependencies:
-  hive_ce: ^2.10.0
+  hive_ce: ^2.16.0
 
 dev_dependencies:
   fake_async: ^1.3.1
